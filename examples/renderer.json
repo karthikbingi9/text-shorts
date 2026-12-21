@@ -1,0 +1,503 @@
+[
+  {
+    "page": 1,
+    "speaker": "GRAY",
+    "text": "You owe me twelve bucks for electricity.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "IMAGE_POP"
+    ],
+    "image_id": "IMG_1",
+    "clear_after": false
+  },
+  {
+    "page": 1,
+    "speaker": "BLUE",
+    "text": "Did I leave the oven on?",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 1,
+    "speaker": "GRAY",
+    "text": "You charged your phone in my kitchen.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 1,
+    "speaker": "BLUE",
+    "text": "You mean our kitchen?",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 1,
+    "speaker": "GRAY",
+    "text": "Check the sign right above the socket.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 2,
+    "speaker": "BLUE",
+    "text": "I thought that was a joke.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 2,
+    "speaker": "GRAY",
+    "text": "One dollar per minute, since yesterday morning.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 2,
+    "speaker": "BLUE",
+    "text": "Wow. Does the outlet also validate parking?",
+    "sfx": [
+      "IMESSAGE_POP",
+      "VINE_BOOM"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 2,
+    "speaker": "GRAY",
+    "text": "You were plugged in for twelve whole minutes.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 2,
+    "speaker": "BLUE",
+    "text": "You stood there with a stopwatch?",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 2,
+    "speaker": "GRAY",
+    "text": "I run a business, not a charity.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 3,
+    "speaker": "BLUE",
+    "text": "Does your little business have terms?",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 3,
+    "speaker": "GRAY",
+    "text": "They're right there. Read the small print.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "IMAGE_POP"
+    ],
+    "image_id": "IMG_2",
+    "clear_after": false
+  },
+  {
+    "page": 3,
+    "speaker": "BLUE",
+    "text": "All devices, both tenants, no exceptions?",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 3,
+    "speaker": "GRAY",
+    "text": "Yep. Whoever owns the outlet gets paid.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 3,
+    "speaker": "BLUE",
+    "text": "And the garage outlets are on my meter.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 4,
+    "speaker": "GRAY",
+    "text": "Here we go. Your stupid little technicalities.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 4,
+    "speaker": "BLUE",
+    "text": "Relax. I'm admiring your business model.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 4,
+    "speaker": "GRAY",
+    "text": "Quit dodging the d*** bill.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "BLEEP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 4,
+    "speaker": "BLUE",
+    "text": "What ran from eight to eight last night?",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 4,
+    "speaker": "GRAY",
+    "text": "No idea. Bet you can't roast me.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 4,
+    "speaker": "BLUE",
+    "text": "You handed me the cord.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "VINE_BOOM"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 5,
+    "speaker": "BLUE",
+    "text": "Socket Sherlock",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 5,
+    "speaker": "GRAY",
+    "text": "Wattson",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 5,
+    "speaker": "BLUE",
+    "text": "Discount Edison",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 5,
+    "speaker": "GRAY",
+    "text": "Budget Batman",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 5,
+    "speaker": "BLUE",
+    "text": "Captain Kilowatt",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 5,
+    "speaker": "GRAY",
+    "text": "Meter Pan",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 6,
+    "speaker": "BLUE",
+    "text": "Plugzilla",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 6,
+    "speaker": "GRAY",
+    "text": "Cord Lord",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 6,
+    "speaker": "BLUE",
+    "text": "Outlet Ogre",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 6,
+    "speaker": "GRAY",
+    "text": "Power Ranger",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 6,
+    "speaker": "BLUE",
+    "text": "Fuse Wayne",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 6,
+    "speaker": "GRAY",
+    "text": "Grid Goblin",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 7,
+    "speaker": "BLUE",
+    "text": "That's it.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 7,
+    "speaker": "BLUE",
+    "text": "I'M LOCKING IN.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 7,
+    "speaker": "GRAY",
+    "text": "What???",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 7,
+    "speaker": "BLUE",
+    "text": "You taxed a phone at one percent.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 7,
+    "speaker": "BLUE",
+    "text": "Now watch that phone pay half my rent.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "VINE_BOOM"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 8,
+    "speaker": "BLUE",
+    "text": "You put a tollbooth on a socket.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 8,
+    "speaker": "BLUE",
+    "text": "I put your terms inside my pocket.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "VINE_BOOM"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 8,
+    "speaker": "BLUE",
+    "text": "You gave a plug a cover charge.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 8,
+    "speaker": "BLUE",
+    "text": "Mine takes cables extra large.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "VINE_BOOM"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 8,
+    "speaker": "BLUE",
+    "text": "Your rates run straight through day and night.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 8,
+    "speaker": "BLUE",
+    "text": "My porch cam caught your charging light.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "VINE_BOOM"
+    ],
+    "image_id": null,
+    "clear_after": true
+  },
+  {
+    "page": 9,
+    "speaker": "BLUE",
+    "text": "One flat rate, no special deals.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 9,
+    "speaker": "BLUE",
+    "text": "Guess whose phone has four wheels?",
+    "sfx": [
+      "IMESSAGE_POP",
+      "VINE_BOOM"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 9,
+    "speaker": "GRAY",
+    "text": "Fine! Keep your twelve. I give up.",
+    "sfx": [
+      "IMESSAGE_POP"
+    ],
+    "image_id": null,
+    "clear_after": false
+  },
+  {
+    "page": 9,
+    "speaker": "BLUE",
+    "text": "I did. You still owe me seven hundred eight.",
+    "sfx": [
+      "IMESSAGE_POP",
+      "IMAGE_POP"
+    ],
+    "image_id": "IMG_3",
+    "clear_after": true
+  }
+]

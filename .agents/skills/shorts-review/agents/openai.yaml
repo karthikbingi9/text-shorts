@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Review"
+  short_description: "Inspect finished exports and deliver verified files"
+  default_prompt: "Use $shorts-review to verify and package the finished Shorts without publishing."

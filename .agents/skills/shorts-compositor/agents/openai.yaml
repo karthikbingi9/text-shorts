@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat Compositor"
+  short_description: "Lay out and animate chat over vertical gameplay"
+  default_prompt: "Use $shorts-compositor to render the approved text conversation with its timed media."

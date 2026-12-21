@@ -1,0 +1,80 @@
+/* Adapted from Saganaki22/iSpoof index.html at 19c3290ef5d6ffcd9436807e6cf823620cc1c5bc.
+ * Copyright 2025 Saganaki22. Apache-2.0 (see LICENSE).
+ * Modified for text-shorts: extracted the chat rules, removed network imports
+ * and editor styles, then added .shorts dark mode and video spacing below.
+ */
+* {
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', system-ui, sans-serif;
+}
+
+.message-bubble {
+    max-width: 255px;
+    word-wrap: break-word;
+    line-height: 1.35;
+    font-size: 17px;
+    padding: 8px 14px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: pre-wrap;
+}
+
+.user-bubble {
+    background: #007AFF;
+    color: white;
+    border-radius: 18px 18px 4px 18px;
+}
+
+.contact-bubble {
+    background: #E5E5EA;
+    color: #000000;
+    border-radius: 18px 18px 18px 4px;
+}
+
+.contact-photo {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.message-bubble img {
+    max-width: 100%;
+    max-height: 192px;
+    object-fit: cover;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Video overrides. The adapter scales one CSS pixel to 886 / 375 video pixels. */
+.shorts .message-bubble {
+    max-width: 320px;
+    line-height: 1.19;
+    padding: 6px 11px;
+    overflow: visible;
+    text-overflow: clip;
+}
+.shorts .user-bubble {
+    background: #0A84FF;
+}
+.shorts .contact-bubble {
+    background: #262629;
+    color: white;
+}
+.shorts .contact-photo {
+    width: 30px;
+    height: 30px;
+    background: #777981;
+    font-size: 16px;
+}
+.shorts .message-bubble img {
+    max-width: 288px;
+    max-height: 240px;
+    object-fit: contain;
+}

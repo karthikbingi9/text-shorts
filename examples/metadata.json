@@ -1,0 +1,17 @@
+{
+  "title": "the outlet fought back 💀",
+  "hashtags": ["#roommates", "#textstories", "#comedy", "#rent", "#shorts"],
+  "description": "A roommate sets a price for every minute on the charger. Fictional text comedy.",
+  "slot": "morning",
+  "characters": {"GRAY": "Lena", "BLUE": "Max"},
+  "archetype": "roommate running a household utility racket",
+  "premise": "metering the kitchen outlet by the minute",
+  "receipt": "terms apply to the owner's separately metered garage as well",
+  "twist": "the rule prices an overnight EV charge, minus a twelve dollar credit",
+  "final_visual": "garage session summary and net amount due",
+  "images": {
+    "IMG_1": "Candid photo of a phone at one percent plugged into a white tiled kitchen wall. Corner of a handwritten yellow rate card and green thumbtack. No people or logos. Keep important details centered.",
+    "IMG_2": "Draw a fictional house rate card with the same yellow paper and green tack. Print exactly in large type: $1 / min · All devices · Both tenants · Pay the outlet owner · 24 hours.",
+    "IMG_3": "Draw a fictional garage charging summary. One large total and one detail line. Lena's EV • 8 PM to 8 AM. 720 min − $12 credit. Net due $708. No real payment provider."
+  }
+}

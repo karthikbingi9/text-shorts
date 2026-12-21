@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roast Dialogue"
+  short_description: "Write and validate the exchanges, volley and verse"
+  default_prompt: "Use $shorts-dialogue to turn one story into chat pages ready for synthesis."

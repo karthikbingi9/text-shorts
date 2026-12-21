@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference Study"
+  short_description: "Measure chat composition, story beats and pacing"
+  default_prompt: "Use $shorts-reference to calibrate this production from available reference clips."

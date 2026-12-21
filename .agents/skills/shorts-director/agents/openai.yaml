@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Director"
+  short_description: "Coordinate three original text-message Shorts"
+  default_prompt: "Use $shorts-director to plan and produce a new three-slot batch in this repository."

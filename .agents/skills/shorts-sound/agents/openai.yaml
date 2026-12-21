@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sound Editing"
+  short_description: "Place pops, bleeps, impacts and music against speech"
+  default_prompt: "Use $shorts-sound to mix the cues around the processed voice recordings."
