@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Comedy Engine"
+  short_description: "Add a second laugh or repair a flat middle"
+  default_prompt: "Use $shorts-comedy-engine to add a second laugh or repair a flat middle and check the resulting files."

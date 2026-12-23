@@ -1,9 +1,28 @@
 ---
 name: shorts-director
-description: "Coordinate a three-slot run of original text-message Shorts. Use for a new daily batch, production setup or resuming unfinished slots in text-shorts."
+description: "Use to coordinate a new run or restart in the text-shorts project."
 ---
 
-# Shorts Director
+# Director
+
+## V4
+
+Use [the shared contract](../../../CONTRACT.md) and [stage order](../../../prompts/V4.md). Apply this pass when asked to coordinate a new run or restart.
+
+1. Start with brief and runs/production_history.json.
+2. Run doctor. Choose profile and seed, reserve a new id, run batch, then reconcile each requested slot against the report.
+3. Deliver batch.json and report.json. Hand off to `shorts-reference` when applicable.
+
+**Acceptance check**
+Require the requested count, zero shortfall and one result per slot. A blocked neighbor must not remove a good render.
+
+**Calibration**
+Keep “three separate hashes and three statuses”. Reject “a single success banner after two failures”.
+
+**Recovery**
+If the check fails, resume the same batch and inspect the first error in events.jsonl. Record the unresolved issue if it persists.
+
+## V3 route only
 
 Start at the project root. Read SHORTS_FACTORY_V3.md for the editorial and delivery requirements, then prompts/IMPLEMENT.md for first-time setup or prompts/RUN_BATCH.md for a normal run. Treat the master document’s start command as active only for an explicit production request.
 

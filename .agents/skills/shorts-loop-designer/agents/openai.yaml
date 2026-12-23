@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Loop Designer"
+  short_description: "Test whether the ending rewards a replay"
+  default_prompt: "Use $shorts-loop-designer to test whether the ending rewards a replay and check the resulting files."

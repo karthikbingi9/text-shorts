@@ -143,7 +143,7 @@ class Conversation(unittest.TestCase):
 
     def test_project_files(self):
         skills=sorted((ROOT/".agents/skills").glob("*/SKILL.md"))
-        self.assertEqual(len(skills),10)
+        self.assertEqual(len(skills),27)
         for file in skills:
             body=c.read(file)
             self.assertIn("name: "+file.parent.name+"\n",body)

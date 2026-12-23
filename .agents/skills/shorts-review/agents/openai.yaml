@@ -1,4 +1,4 @@
 interface:
   display_name: "Shorts Review"
-  short_description: "Inspect finished exports and deliver verified files"
-  default_prompt: "Use $shorts-review to verify and package the finished Shorts without publishing."
+  short_description: "Decide the disposition of a candidate"
+  default_prompt: "Use $shorts-review to decide the disposition of a candidate and check the resulting files."

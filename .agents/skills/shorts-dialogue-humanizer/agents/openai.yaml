@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Dialogue Humanizer"
+  short_description: "Remove exposition or repair a stiff performance"
+  default_prompt: "Use $shorts-dialogue-humanizer to remove exposition or repair a stiff performance and check the resulting files."

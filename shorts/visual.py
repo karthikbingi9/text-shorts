@@ -82,22 +82,41 @@ def rounded(w,h,radii,fill):
     return im
 
 
-def bubble(row, size):
+def bubble(row, size, theme=None):
     base = CSS[".message-bubble"]
     side = CSS[".user-bubble" if row["speaker"]=="BLUE" else ".contact-bubble"]
+    if theme and row["speaker"] == "BLUE":
+        side = dict(side, background=CSS["."+theme]["background"])
     pad_y,pad_x = map(px,base["padding"].split())
     face = font(size)
+    # Standalone emoji can use a system color font. Reject unsupported
+    # joined sequences rather than burning missing-glyph boxes into the video.
+    icons = {}
+    text = row['text']
+    if theme:
+        missing=bytes(face.getmask(chr(0x10ffff)))
+        for c in set(text):
+            if ord(c)>=0x1f000 or (ord(c)>127 and bytes(face.getmask(c))==missing):
+                require(ord(c)>=0x1f000 and '\u200d' not in text,'unsupported glyph or sequence')
+                emoji=ImageFont.truetype(os.getenv("SHORTS_EMOJI","NotoColorEmoji.ttf"),109)
+                require(bytes(emoji.getmask(c))!=bytes(emoji.getmask(chr(0x10ffff))),'missing emoji')
+                icons[c]=emoji
+        if icons:
+            require(all(w in icons or not set(w)&icons.keys() for w in text.split()),
+                    'separate emoji with spaces')
+    def length(line):
+        return sum(size if c in icons else face.getlength(c) for c in line) if icons else face.getlength(line)
     limit = px(base["max-width"])-2*pad_x
     lines = [""]
     for word in row["text"].split():
-        require(face.getlength(word)<=limit, "unbreakable word too wide")
+        require(length(word)<=limit, "unbreakable word too wide")
         line = (lines[-1]+" "+word).strip()
-        if face.getlength(line)>limit:
+        if length(line)>limit:
             lines.append(word)
         else:
             lines[-1] = line
     step = round(float(base["line-height"])*size)
-    widths = [face.getbbox(line) for line in lines]
+    widths = [(0,0,round(length(line)),size) if icons else face.getbbox(line) for line in lines]
     w = max(72,max(box[2]-box[0] for box in widths)+2*pad_x)
     h = step*len(lines)+2*pad_y
     im = rounded(w,h,[px(x) for x in side["border-radius"].split()],side["background"])
@@ -105,7 +124,17 @@ def bubble(row, size):
     for i,(line,(x0,y0,x1,y1)) in enumerate(zip(lines,widths)):
         x = pad_x if len(lines)>1 else (w-x1+x0)//2
         y = pad_y+i*step+(step-y1+y0)//2
-        d.text((x-x0,y-y0),line,fill=side["color"],font=face)
+        if not icons:
+            d.text((x-x0,y-y0),line,fill=side["color"],font=face)
+        else:
+            for c in line:
+                if c in icons:
+                    tile=Image.new('RGBA',(160,160))
+                    ImageDraw.Draw(tile).text((80,80),c,font=icons[c],anchor='mm',embedded_color=True)
+                    im.alpha_composite(tile.resize((size,size),Image.Resampling.LANCZOS),(round(x),y))
+                else:
+                    d.text((round(x),y+size//2),c,anchor="lm",fill=side["color"],font=face)
+                x+=length(c)
     return im
 
 

@@ -1,4 +1,14 @@
-# Production files and commands
+# Shared contract
+
+Keep credentials, inputs, generated runs and production history private. Run from the repository root. Reserve a stable ID per episode. Never overwrite a verified file. Preserve the [iSpoof credit](ui/ispoof/NOTICE.md). No paid access, external publishing or scheduling.
+
+## V4
+
+Use the [V4 data and release contract](docs/outputs.md) and [production guide](SHORTS_FACTORY_V4.md). A V4 batch has batch.json and numbered VIDEO_NN slots. Work with batch, resume, repair and analytics. Choose 1, 3, 5 or 10 slots at 30 or 60 fps. Use 48 kHz sample positions relative to program start. The inspection gate is separate from scored editorial review. Never run the classic lint, plan, render, qc or audit on a V4 slot.
+
+## Classic V3 only
+
+### Production files and commands
 
 Run commands from the repository root. Replace SLOT with a slot directory and BATCH with its parent. Use the same paths on retries.
 

@@ -30,19 +30,20 @@ def measure(path):
     return float(stats["input_i"]),float(stats["input_tp"])
 
 
-def inspect(path, count, test=False):
+def inspect(path, count, test=False, fps=FPS, limits=(60,90)):
+    require(fps in (30,60), 'unsupported fps')
     video,audio,duration = probe(path)
     require((video["codec_name"],video["width"],video["height"],video["pix_fmt"]) ==
             ("h264",1080,1920,"yuv420p"), "video stream format")
     require(audio and (audio["codec_name"],audio["sample_rate"],audio["channels"]) ==
             ("aac","48000",2), "audio stream format")
     require(abs(float(audio["duration"]) - duration) < .05, "audio end drift")
-    require(abs(duration-count/FPS) <= 1/FPS and (test or 60 <= duration <= 90), "runtime")
-    require(Fraction(video["avg_frame_rate"]) == FPS, "average frame rate")
+    require(abs(duration-count/fps) <= 1/fps and (test or limits[0] <= duration <= limits[1]), "runtime")
+    require(Fraction(video["avg_frame_rate"]) == fps, "average frame rate")
     pts = run("ffprobe","-v","error","-select_streams","v:0","-show_entries",
               "frame=best_effort_timestamp_time","-of","json",path)
     frames = json.loads(pts)["frames"]
-    require(len(frames)==count and all(abs(float(f["best_effort_timestamp_time"])-i/FPS)<.0001
+    require(len(frames)==count and all(abs(float(f["best_effort_timestamp_time"])-i/fps)<.0001
                                        for i,f in enumerate(frames)), "missing frame or irregular cadence")
     run("ffmpeg","-nostdin","-v","error","-xerror","-i",path,"-f","null","-")
     level,peak = measure(path)

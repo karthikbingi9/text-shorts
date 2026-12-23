@@ -1,9 +1,28 @@
 ---
 name: shorts-voices
-description: "Direct and synthesize contrasting voice performances for a message Short. Use for casting, pronunciation, pacing and per-line WAV preparation."
+description: "Use to synthesize or regenerate dialogue in the text-shorts project."
 ---
 
-# Voice Direction
+# Voices
+
+## V4
+
+Use [the shared contract](../../../CONTRACT.md) and [stage order](../../../prompts/V4.md). Apply this pass when asked to synthesize or regenerate dialogue.
+
+1. Start with approved characters, messages and local voice model.
+2. Confirm catalog availability, lock identity per speaker and listen for clipped attacks. Regenerate only changed cache keys. Compare the measured take to the display.
+3. Deliver takes.json and voiceovers/NNN.wav. Hand off to `shorts-images` when applicable.
+
+**Acceptance check**
+One mono 48 kHz PCM16 take per message, correct speaker and nonzero energy.
+
+**Calibration**
+Keep “two consistent actors with different rates”. Reject “a single narrator reading both labels”.
+
+**Recovery**
+If the check fails, restore the configured model, then resume. Flite is explicitly a rehearsal option. Record the unresolved issue if it persists.
+
+## V3 route only
 
 Read prompts/06-voices.md and CONTRACT.md. Resolve available voices from the authorized provider. Lock Blue for all slots. Keep Gray distinct in each. Listen to a reversal and a volley before generating the rest, when supported.
 

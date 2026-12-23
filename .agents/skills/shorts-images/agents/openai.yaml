@@ -1,4 +1,4 @@
 interface:
-  display_name: "Story Images"
-  short_description: "Create the hook, accurate evidence and final reveal"
-  default_prompt: "Use $shorts-images to produce the three evidence images for this conversation."
+  display_name: "Shorts Images"
+  short_description: "Create or check fictional evidence"
+  default_prompt: "Use $shorts-images to create or check fictional evidence and check the resulting files."

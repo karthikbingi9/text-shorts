@@ -1,0 +1,7 @@
+{
+  "daily": {"fps":30, "background":"skyline", "preset":"veryfast", "threads":4},
+  "smooth": {"fps":60, "background":"skyline", "preset":"veryfast", "threads":4},
+  "clean": {"fps":30, "background":"clean", "preset":"veryfast", "threads":3},
+  "lite": {"fps":30, "background":"clean", "preset":"ultrafast", "threads":2},
+  "gameplay": {"fps":60, "background":"footage", "preset":"veryfast", "threads":4}
+}

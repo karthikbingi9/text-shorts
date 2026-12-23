@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Visual Director"
+  short_description: "Decide how to stage a reveal"
+  default_prompt: "Use $shorts-visual-director to decide how to stage a reveal and check the resulting files."

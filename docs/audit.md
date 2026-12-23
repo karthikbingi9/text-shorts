@@ -1,0 +1,10 @@
+# V3 audit and implementation order · 23 December 2026
+
+Snapshot 48bd265840ff902ff6d6f7410f668cf8601af818 follows initial commit 74b7c81. Inspected tracked tree, both revisions, the ten project skills and their agent manifests, all prompts, instructions, contracts, CSS, Python, tests and examples before editing. The checkout had no production history, real takes, footage or prior completed episode. The PNG demonstrates aligned text, but neither it nor the tone fixtures can demonstrate acting or retention. The charger example plants a clear rule and pays it off arithmetically. Its interchangeable nickname run, fixed catchphrase and prescribed verse would make every genre sound alike.
+
+The local host exposed nine processors, about 9.7 GiB RAM and 18 GiB free. Python 3.12.16, Pillow 13, NumPy 2.3.5, FFmpeg 7.1.6. All five checks exited zero. Doctor passed, 14 unit tests passed, lint found 49 bubbles and 256 display words without warnings. Demo measured 4 s / 240 frames / −14.20 LUFS / −8.67 dBTP. Nine pages measured 71.433333 s / 4286 frames / −13.99 LUFS / −7.35 dBTP, wall time 112.139 s. Synthetic charts and tones only.
+
+1. Preserve V3's strict validator, locked cast conventions, sample clock, commands and license. Split V4's data model so relaxed timing cannot leak into V3. Fix stale equal-duration input checks and protect accepted work.
+2. Replace manual history merge and literal-only detection for V4. Reserve concepts across parallel slots, rank alternatives and isolate failures. Cache by content including settings and model. Preserve a path for agent-written stories.
+3. Supply offline speech, original evidence graphics, procedural backgrounds and mix automation. Keep the CSS adapter. Improve hierarchy, scrolling and entrance timing. Detect missing lines and corrupt exports.
+4. Couple director and specialist instructions to concrete artifacts, require independent editorial evidence and exercise crash recovery. Benchmark three actual narratives privately. Never infer performance from internal scores.

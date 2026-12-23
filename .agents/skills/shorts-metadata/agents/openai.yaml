@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Metadata"
+  short_description: "Package the story without a spoiler"
+  default_prompt: "Use $shorts-metadata to package the story without a spoiler and check the resulting files."

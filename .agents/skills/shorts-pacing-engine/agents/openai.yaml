@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Pacing Engine"
+  short_description: "Align processed speech and reveal timing"
+  default_prompt: "Use $shorts-pacing-engine to align processed speech and reveal timing and check the resulting files."

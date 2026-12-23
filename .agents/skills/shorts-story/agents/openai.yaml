@@ -1,4 +1,4 @@
 interface:
-  display_name: "Story Development"
-  short_description: "Design original setups, reversals and visual endings"
-  default_prompt: "Use $shorts-story to pitch three distinct stories with planted visual clues."
+  display_name: "Shorts Story"
+  short_description: "Develop candidates before casting"
+  default_prompt: "Use $shorts-story to develop candidates before casting and check the resulting files."

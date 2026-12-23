@@ -78,3 +78,20 @@
     max-height: 240px;
     object-fit: contain;
 }
+
+/* V4 chat accents. Leave V3 class values intact. */
+.blueberry {
+    background: #1765CC;
+    accent: #87C8FF;
+    panel: #10131E;
+}
+.iris {
+    background: #6445CA;
+    accent: #C2AAFF;
+    panel: #141220;
+}
+.lagoon {
+    background: #036B72;
+    accent: #7DE2CB;
+    panel: #0C191F;
+}

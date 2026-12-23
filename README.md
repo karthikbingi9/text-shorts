@@ -1,4 +1,30 @@
-# text-shorts
+# Text Shorts Factory V4
+
+Create private fictional two-person chat comedies locally. The default V4 workflow scores candidate scripts, casts two synthetic voices, measures each line, renders a scrolling iSpoof chat and checks the decoded 1080 × 1920 H.264/AAC video. An editing agent or reviewer must listen, check the muted cut and document the verdict before promotion. No upload, scheduling, paid API or background job.
+
+## Quick start for Linux
+
+Use Python 3.10+ with venv, FFmpeg 6+ with ffprobe, libx264, AAC and loudnorm, DejaVu Sans regular and bold, curl and sha256sum. Tested on Python 3.12. The optional voice download uses the [Kokoro v1.0 release](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0) and verifies both files. See the [model card](https://huggingface.co/hexgrad/Kokoro-82M). Review the terms for your use. Runtime is offline.
+
+```bash
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements-voice.txt
+bash scripts/setup-voices.sh
+python3 -m shorts doctor
+python3 -m shorts batch --count 3 --profile daily --id first --jobs 2
+python3 -m shorts resume runs/first
+```
+
+For a first rehearsal the included 16 example concepts work offline. For a real series use fresh drafts with `--stories inputs/new.json` or the optional local writer. Read the [production guide](SHORTS_FACTORY_V4.md) for agent instructions, output paths, review and other profiles. Run `bash scripts/check.sh` for local checks, or add `--with-flite` for a disposable 60 fps damage and recovery test with FFmpeg libflite. The [V4 route](prompts/V4.md) maps all 27 skills to their inputs and outputs.
+
+| Find | Read |
+| --- | --- |
+| Input fields, review and status | [Contract](CONTRACT.md) · [Output schema](docs/outputs.md) |
+| Engineering | [Architecture](docs/architecture.md) · [Migration](docs/migration.md) · [Troubleshooting](docs/troubleshooting.md) |
+| Evidence | [Audit](docs/audit.md) · [Reference comparison](docs/references.md) · [Benchmark](docs/benchmark.md) · [Changes](CHANGELOG.md) |
+
+# Classic V3 workflow
 
 Create three original fictional text-message Shorts with an agent, a dark-mode [iSpoof](ui/ispoof/NOTICE.md) chat display and a local FFmpeg renderer. The opening claim, evidence image and final visual are linked by one story. Gray appears on the left. Blue answers on the right.
 

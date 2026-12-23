@@ -27,7 +27,11 @@ def doctor():
     if tools["PIL"]:
         from .visual import font
         font(40)
-    return {"python":platform.python_version(),"tools":tools,"ready":all(tools.values()),
+    devices={"cpus":__import__("os").cpu_count(),"free_mib":shutil.disk_usage(ROOT).free//2**20,
+             "nvidia":Path("/dev/nvidia0").exists(),"dri":Path("/dev/dri").exists(),
+             "kokoro":bool(find_spec("kokoro_onnx")) and all((ROOT/"inputs/models"/f).is_file()
+                 for f in ["kokoro-v1.0.onnx","voices-v1.0.bin"])}
+    return {"resources":devices,"python":platform.python_version(),"tools":tools,"ready":all(tools.values()),
             "skills":len(list((ROOT/".agents/skills").glob("*/SKILL.md"))),
             "note":"Local tools only. Check authorized voices, gameplay and music separately."}
 
@@ -80,6 +84,16 @@ def audit(batch):
     return {"checked_prior_slots":len(older),"gameplay_pending":missing,"slots":len(entries)}
 
 
+def inputs_hash(slot,cut):
+    from .speech import digest,sha
+    files=[slot/name for name in ("renderer.json","cues.json","gameplay.json","assets/music.wav")]
+    files += [slot/e["voice"] for e in cut["events"]]
+    files += [slot/e["image"] for e in cut["events"] if "image" in e]
+    files += list((slot/"assets").glob("*POP.wav"))+list((slot/"assets").glob("*BOOM.wav"))
+    files += [slot/load(slot/"gameplay.json")["path"],ROOT/"ui/ispoof/chat.css"]
+    return digest(sorted((str(p.resolve().relative_to(slot.resolve())) if p.resolve().is_relative_to(slot.resolve()) else p.name,sha(p)) for p in files))
+
+
 def render(slot):
     from .media import mix, encode, inspect
     require(not (slot/"final_video.mp4").exists(),"protect the verified export, work in a new slot")
@@ -88,6 +102,7 @@ def render(slot):
     cut.update(gameplay={"source_id":source,"start_frame":start,
                          "end_frame":start+cut["frames"],"use_audio":audio},
                music="assets/music.wav")
+    cut["inputs_hash"]=inputs_hash(slot,cut)
     save(slot/"timeline.json",cut)
     with tempfile.TemporaryDirectory(dir=slot) as temp:
         out = Path(temp)/"candidate.mp4"
@@ -107,6 +122,8 @@ def qc(slot):
     fresh = timeline(rows,[wav_length(slot/f"voiceovers/{n:03}.wav")
                           for n in range(1,len(rows)+1)],load(slot/"cues.json"))
     require(all(cut[k]==v for k,v in fresh.items()), "stale timing data, re-render")
+    if "inputs_hash" in cut:
+        require(cut["inputs_hash"]==inputs_hash(slot,cut),"changed media, re-render")
     path = slot/"review.mp4"
     if not path.exists():
         path = slot/"final_video.mp4"
@@ -157,8 +174,13 @@ def main():
         p = sub.add_parser(cmd)
         if cmd not in ("doctor","demo"):
             p.add_argument("path", type=Path, metavar={"lint":"RENDERER_OR_SLOT","audit":"BATCH"}.get(cmd,"SLOT"))
+    if len(sys.argv) > 1 and sys.argv[1] not in ("doctor","demo","lint","plan","audit","render","qc"):
+        from .factory import register, produce
+        register(sub)
     a = parser.parse_args()
-    if a.command == "lint":
+    if a.command in ("batch","resume","repair","analytics"):
+        result = produce(a)
+    elif a.command == "lint":
         result = validate(load(a.path/"renderer.json" if a.path.is_dir() else a.path))
     elif a.command == "plan":
         _,cut = plan(a.path)
@@ -168,7 +190,7 @@ def main():
     else:
         result = {"audit":audit,"render":render,"qc":qc}[a.command](a.path)
     print(json.dumps(result,indent=2))
-    if result.get("ready") is False or result.get("mix_in_range") is False:
+    if result.get("complete",result.get("ready")) is False or result.get("mix_in_range") is False:
         return 1
     return 0
 
@@ -176,6 +198,6 @@ def main():
 if __name__=="__main__":
     try:
         sys.exit(main())
-    except (ValueError, OSError, TypeError, IndexError, KeyError, RuntimeError, wave.Error,
+    except (ValueError, OSError, ImportError, TypeError, IndexError, KeyError, RuntimeError, wave.Error,
             StopIteration, subprocess.CalledProcessError) as exc:
         sys.exit(f"Check inputs: {exc}")

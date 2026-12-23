@@ -1,0 +1,586 @@
+[
+  [
+    "roast",
+    "a very private concert",
+    "music",
+    "A guitarist wants his neighbor to stop heckling rehearsals.",
+    "applause",
+    "The ovation celebrates the closing window.",
+    [
+      "Finn",
+      "Jo"
+    ],
+    [
+      "vain guitarist",
+      "exhausted neighbor"
+    ],
+    [
+      "Stop clapping during my guitar solos.",
+      "Can you quit the sarcastic applause?"
+    ],
+    [
+      "You heard that through the wall?",
+      "The whole building heard it. Even the baby joined in.",
+      "That kid's been awake since your first chord.",
+      "My teacher says I need a real audience.",
+      "You bought tickets to my first show!",
+      "Yeah. Then you stopped advertising in the elevator.",
+      "Your teacher lives across town for a reason.",
+      "Well I finally nailed that last note!",
+      "Sure. Do exactly what you did after that.",
+      "Close my window?",
+      "Yeah. Listen to that applause."
+    ],
+    [
+      10,
+      "BUILDING CHAT",
+      "24 new messages"
+    ]
+  ],
+  [
+    "misunderstanding",
+    "a little help moving",
+    "movingday",
+    "A friend takes a request for moving boxes literally.",
+    "boxes",
+    "The boxes move because they all contain cats.",
+    [
+      "Bea",
+      "Lee"
+    ],
+    [
+      "stressed mover",
+      "eager volunteer"
+    ],
+    [
+      "Why is my moving box breathing?",
+      "The boxes are walking away!"
+    ],
+    [
+      "You asked for moving boxes.",
+      "I meant empty ones for my dishes!",
+      "Oh. Well these were free at the shelter.",
+      "Please tell me you didn't adopt six cats.",
+      "Of course not. I just volunteered to foster.",
+      "Good. Your apartment allows pets, right?",
+      "They needed an address with stairs and a yard.",
+      "You put down my new house?",
+      "Relax. The boxes already know their way home."
+    ],
+    [
+      4,
+      "FOSTER DAY",
+      "6 pickups"
+    ]
+  ],
+  [
+    "betrayal",
+    "the surprise committee",
+    "birthday",
+    "A best friend leaks the surprise party location.",
+    "map",
+    "The birthday guest has been delivering the party food.",
+    [
+      "Jules",
+      "Ray"
+    ],
+    [
+      "wounded planner",
+      "delivery driver"
+    ],
+    [
+      "You sent him the party map!",
+      "You ruined the surprise party!"
+    ],
+    [
+      "He already knew the address.",
+      "I told everyone to park behind the bowling alley.",
+      "Good call. He didn't recognize a single car.",
+      "Then why did he text me about balloons?",
+      "He saw them through your kitchen window.",
+      "You let him come to the house early?",
+      "You chose delivery. He's working tonight.",
+      "I picked contactless! I even tipped in the app!",
+      "You tipped the birthday boy four bucks."
+    ],
+    [
+      6,
+      "DELIVERY",
+      "Driver outside"
+    ]
+  ],
+  [
+    "relationship",
+    "the emergency contact",
+    "dating",
+    "An ex objects to being listed on an emergency form.",
+    "contact",
+    "The only emergency is the plant they share.",
+    [
+      "Maya",
+      "Sam"
+    ],
+    [
+      "suspicious ex",
+      "solemn gardener"
+    ],
+    [
+      "Take me off your emergency contacts.",
+      "Why am I your emergency contact?"
+    ],
+    [
+      "You're the only one who knows what to do.",
+      "We broke up last year! Call your brother.",
+      "He thinks a little sunshine fixes everything.",
+      "What happened? Are you hurt?",
+      "I'm fine. It's the little guy. He's turning yellow.",
+      "Wait. You still have our lemon tree?",
+      "Of course. I even gave him your last name.",
+      "That's actually sweet. Where is he?",
+      "Outside your door. It's your weekend."
+    ],
+    [
+      6,
+      "CARE SCHEDULE",
+      "Alternate weekends"
+    ]
+  ],
+  [
+    "college",
+    "curved grades",
+    "college",
+    "A student challenges a group project contribution.",
+    "slide",
+    "A silent teammate supplied every correction as tracked changes.",
+    [
+      "Ivy",
+      "Bo"
+    ],
+    [
+      "panicked presenter",
+      "meticulous proofreader"
+    ],
+    [
+      "You added one word to our presentation.",
+      "You only edited one slide!"
+    ],
+    [
+      "Look at the edit history.",
+      "We worked on those slides for three whole weeks.",
+      "I know. I read every version.",
+      "Our professor said the writing was flawless.",
+      "My favorite thing she said was concise.",
+      "So now you're taking credit for the writing?",
+      "Just the parts that aren't there.",
+      "I'm taking your name off the last slide.",
+      "Before you do that, switch on tracked changes.",
+      "Why is the entire screen red?",
+      "I added 'thanks.' Then I cut nine hundred words."
+    ],
+    [
+      10,
+      "VERSION HISTORY",
+      "812 deletions"
+    ]
+  ],
+  [
+    "workplace",
+    "the shortest meeting",
+    "work",
+    "A manager is delighted with a sudden increase in productivity.",
+    "meeting",
+    "Workers finish early by canceling the productivity meeting.",
+    [
+      "Vic",
+      "Kit"
+    ],
+    [
+      "self important manager",
+      "practical assistant"
+    ],
+    [
+      "Why did productivity jump on Friday?",
+      "What happened to Friday's meeting?"
+    ],
+    [
+      "Everyone got an extra hour to work.",
+      "Fantastic. Was it my new focus seminar?",
+      "I think it had a lot to do with that.",
+      "Can you schedule a weekly meeting to explain it?",
+      "Sure. What time works for you?",
+      "Friday morning. Same time as the seminar.",
+      "We canceled that one last week. You were out sick.",
+      "Wait. So how do we repeat those numbers?",
+      "I'll send flowers. Take your time getting better."
+    ],
+    [
+      8,
+      "LAST FRIDAY",
+      "Seminar canceled"
+    ]
+  ],
+  [
+    "gaming",
+    "ranked in silence",
+    "gaming",
+    "A player gets kicked from voice chat during a tournament.",
+    "mic",
+    "His mom has been calling better plays from the hallway.",
+    [
+      "Ash",
+      "Ren"
+    ],
+    [
+      "loud captain",
+      "calm strategist"
+    ],
+    [
+      "You muted me in the finals!",
+      "Why did you steal my headset?"
+    ],
+    [
+      "Only for the last round.",
+      "I was calling out every enemy position!",
+      "So was somebody else on your mic.",
+      "That was my mom. She was telling me to get off.",
+      "She also said there was someone behind you.",
+      "She was talking about my little brother.",
+      "Still saved the match. We're trying her out tomorrow.",
+      "Mom doesn't even have a headset.",
+      "She does now. Check your room."
+    ],
+    [
+      6,
+      "ROUND FIVE",
+      "1 assist"
+    ]
+  ],
+  [
+    "siblings",
+    "the good plate",
+    "siblings",
+    "A sibling accuses the other of breaking a treasured dish.",
+    "plate",
+    "Mom performs grief so nobody spots the price sticker.",
+    [
+      "Pia",
+      "Cam"
+    ],
+    [
+      "protective sister",
+      "casual younger brother"
+    ],
+    [
+      "You broke Mom's wedding plate!",
+      "Where is the good dinner plate?"
+    ],
+    [
+      "Which one? The one with the little blue ducks?",
+      "Yes. The one she only uses on holidays.",
+      "She said I could put it in the microwave.",
+      "You can't microwave family history!",
+      "Tell that to the price sticker on the bottom.",
+      "Wait. She replaced it? When?",
+      "Every November. They sell them in packs of eight.",
+      "Then why does she cry when we break one?",
+      "That's how she stops us from flipping them over."
+    ],
+    [
+      6,
+      "KITCHEN SHELF",
+      "Pack of 8"
+    ]
+  ],
+  [
+    "customer",
+    "the manager is ready",
+    "retail",
+    "A shopper demands the manager after an employee mocks her.",
+    "mirror",
+    "A complaint about a rude employee describes the caller's own reflection.",
+    [
+      "Elle",
+      "Noah"
+    ],
+    [
+      "persistent shopper",
+      "patient clerk"
+    ],
+    [
+      "Your employee just rolled her eyes at me.",
+      "Your staff keeps copying me!"
+    ],
+    [
+      "Which department are you in?",
+      "Dressing rooms. Red scarf. Very rude.",
+      "Did she say anything to you?",
+      "She mouthed every single word right back at me!",
+      "What happens if you take off the scarf?",
+      "She's taking hers off. Are you watching this?",
+      "Could you take one step to the left?",
+      "She moved too. Get me the manager.",
+      "Sure. What does the sign above her say?",
+      "Full length mirror. Oh.",
+      "I'll give you two a minute."
+    ],
+    [
+      10,
+      "STORE DIRECTORY",
+      "Mirror aisle"
+    ]
+  ],
+  [
+    "awkward",
+    "the wave came back",
+    "neighbors",
+    "A neighbor keeps waving through a window during calls.",
+    "wave",
+    "An accidental wave has become a sign language class attendance check.",
+    [
+      "Cal",
+      "Ava"
+    ],
+    [
+      "embarrassed tenant",
+      "helpful teacher"
+    ],
+    [
+      "Please stop waving at my apartment.",
+      "Are you waving at me again?"
+    ],
+    [
+      "Sorry. My class thought you were joining in.",
+      "I was trying to close the blinds.",
+      "Well you spelled your name perfectly on Tuesday.",
+      "You teach sign language across the street?",
+      "Every morning at nine. You're very punctual.",
+      "Okay. I'll stay out of the window tomorrow.",
+      "I wouldn't do that if I were you.",
+      "Why? Am I blocking somebody's view?",
+      "One more absence and you fail."
+    ],
+    [
+      6,
+      "MORNING CLASS",
+      "Attendance taken"
+    ]
+  ],
+  [
+    "confession",
+    "the secret admirer",
+    "school",
+    "A secret admirer confesses to leaving handwritten notes at school.",
+    "pink",
+    "The crush reads love letters as peer review assignments.",
+    [
+      "Luz",
+      "Jay"
+    ],
+    [
+      "nervous romantic",
+      "distracted reader"
+    ],
+    [
+      "I left you thirty love letters.",
+      "Did you get my secret notes?"
+    ],
+    [
+      "The pink ones with the little hearts?",
+      "You read them! Why didn't you say anything?",
+      "I did. I wrote back every single time.",
+      "I never got a letter from you.",
+      "Check your school email. Look under English.",
+      "Wait. You sent me thirty PDFs?",
+      "I sit next to you in creative writing.",
+      "I know. That's why I picked your locker.",
+      "We were supposed to give each other feedback.",
+      "What did you think of the last one?",
+      "Great tension. I still can't tell if she likes him."
+    ],
+    [
+      8,
+      "ENGLISH CLASS",
+      "30 attachments"
+    ]
+  ],
+  [
+    "revenge",
+    "the last straw",
+    "roommates",
+    "A roommate retaliates against a cereal thief.",
+    "milk",
+    "The thief unknowingly restocks a vending machine.",
+    [
+      "Dan",
+      "Uma"
+    ],
+    [
+      "indignant snacker",
+      "patient inventor"
+    ],
+    [
+      "You put a lock on the milk?",
+      "Why is our fridge taking quarters?"
+    ],
+    [
+      "Only on the shelf with my name on it.",
+      "I had to put in two quarters to eat breakfast!",
+      "And how much did the cereal cost you?",
+      "Nothing. You bought that on Sunday.",
+      "Exactly. Now check the little silver tray.",
+      "There's a note saying I get a free refill.",
+      "Go ahead. You've been a very loyal customer.",
+      "You're finally sharing your milk?",
+      "Check the date. You just paid for tomorrow's carton."
+    ],
+    [
+      6,
+      "BREAKFAST CLUB",
+      "14 purchases"
+    ]
+  ],
+  [
+    "psychology",
+    "the forbidden vacuum",
+    "cleaning",
+    "A roommate tries reverse psychology to get the floor cleaned.",
+    "vacuum",
+    "A tricked cleaner turns the apartment into a job reference.",
+    [
+      "Zoe",
+      "Ben"
+    ],
+    [
+      "smug roommate",
+      "quiet negotiator"
+    ],
+    [
+      "You're banned from using my vacuum.",
+      "Don't touch my new vacuum!"
+    ],
+    [
+      "Because you know I'd clean this whole place better?",
+      "Exactly. I don't think you could handle it.",
+      "Well I already did the living room twice.",
+      "Wow. Guess I was wrong about you.",
+      "I even got the stairs and the kitchen.",
+      "Perfect. Same time next week?",
+      "Sure. Just sign the little form on the counter.",
+      "Is that an invoice for cleaning my apartment?",
+      "No. You're my first reference. Your neighbors pay double."
+    ],
+    [
+      8,
+      "CLIENT REQUEST",
+      "Reference needed"
+    ]
+  ],
+  [
+    "detective",
+    "the missing brownie",
+    "mystery",
+    "An amateur detective identifies the thief by a trail of crumbs.",
+    "crumbs",
+    "A trail of crumbs leads to the detective's own sleepwalking footage.",
+    [
+      "Kai",
+      "Em"
+    ],
+    [
+      "overconfident detective",
+      "observant baker"
+    ],
+    [
+      "I found crumbs outside your bedroom.",
+      "You stole the last brownie!"
+    ],
+    [
+      "Did you follow them all the way down the hall?",
+      "Straight to your door. Case closed.",
+      "My door was locked. Check the hallway camera.",
+      "I already did. The thief was wearing your robe.",
+      "The short blue one with the flowers?",
+      "Yeah. Walked right past the mirror at midnight.",
+      "Zoom in on the reflection for me.",
+      "Why am I wearing your robe?",
+      "Better question. Why did you tuck the brownie into bed?"
+    ],
+    [
+      6,
+      "HALL CAMERA",
+      "Motion at midnight"
+    ]
+  ],
+  [
+    "supernatural",
+    "the haunting fee",
+    "ghosts",
+    "A tenant asks a ghost to stop rattling the pipes at night.",
+    "pipes",
+    "The ghost is the only tenant who can get repairs approved.",
+    [
+      "Ada",
+      "Ed"
+    ],
+    [
+      "sleepy renter",
+      "union minded ghost"
+    ],
+    [
+      "Stop rattling the pipes at midnight.",
+      "Can you haunt a different apartment?"
+    ],
+    [
+      "I've been trying to get someone's attention.",
+      "You've got mine. I have work in six hours.",
+      "The heating's broken. I can see my breath.",
+      "You're a ghost. You don't even breathe.",
+      "Exactly. That's how cold it is in here.",
+      "Fine. I'll call the landlord in the morning.",
+      "Already did. He's sending someone right over.",
+      "I've been calling that man for six months!",
+      "Did you try calling from inside his walls?"
+    ],
+    [
+      8,
+      "MAINTENANCE",
+      "Visit confirmed"
+    ]
+  ],
+  [
+    "underdog",
+    "the paper route",
+    "office",
+    "An intern is mocked for printing a spreadsheet before sorting it.",
+    "paper",
+    "The printout reveals the boss has been paying for blank pages.",
+    [
+      "Rob",
+      "Dee"
+    ],
+    [
+      "sarcastic boss",
+      "detail obsessed intern"
+    ],
+    [
+      "You printed the entire spreadsheet?",
+      "Why is the printer still running?"
+    ],
+    [
+      "You told me to find the biggest waste of money.",
+      "I meant sort the numbers on your computer!",
+      "I did. Then I checked the printer settings.",
+      "And that took three hundred pages of paper?",
+      "Only the first sheet has numbers on it.",
+      "Then why are the other pages coming out blank?",
+      "Your email signature adds 299 blank pages to every printout.",
+      "Okay. Turn it off. Where's the report I emailed you?",
+      "You're holding it. Page one of three hundred."
+    ],
+    [
+      6,
+      "PRINT QUEUE",
+      "300 pages"
+    ]
+  ]
+]

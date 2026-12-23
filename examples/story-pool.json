@@ -1,0 +1,90 @@
+[
+  {
+    "genre": "roast",
+    "title": "a very private concert",
+    "topic": "music",
+    "premise": "A guitarist wants his neighbor to stop heckling rehearsals.",
+    "clue": "applause",
+    "twist": "The ovation celebrates the closing window.",
+    "characters": {
+      "GRAY": {
+        "name": "Finn",
+        "trait": "vain guitarist",
+        "voice": "af_heart",
+        "speed": 1.0
+      },
+      "BLUE": {
+        "name": "Jo",
+        "trait": "exhausted neighbor",
+        "voice": "am_michael",
+        "speed": 0.98
+      }
+    },
+    "messages": [
+      {
+        "text": "Can you quit the sarcastic applause?",
+        "speaker": "GRAY",
+        "delivery": "confused"
+      },
+      {
+        "text": "You heard that through the wall?",
+        "speaker": "BLUE",
+        "delivery": "confused"
+      },
+      {
+        "text": "The whole building heard it. Even the baby joined in.",
+        "speaker": "GRAY",
+        "delivery": "annoyed"
+      },
+      {
+        "text": "That kid's been awake since your first chord.",
+        "speaker": "BLUE",
+        "delivery": "dry"
+      },
+      {
+        "text": "My teacher says I need a real audience.",
+        "speaker": "GRAY",
+        "delivery": "annoyed"
+      },
+      {
+        "text": "You bought tickets to my first show!",
+        "speaker": "BLUE",
+        "delivery": "urgent"
+      },
+      {
+        "text": "Yeah. Then you stopped advertising in the elevator.",
+        "speaker": "GRAY",
+        "delivery": "pleased"
+      },
+      {
+        "text": "Your teacher lives across town for a reason.",
+        "speaker": "BLUE",
+        "delivery": "dry"
+      },
+      {
+        "text": "Well I finally nailed that last note!",
+        "speaker": "GRAY",
+        "delivery": "urgent"
+      },
+      {
+        "text": "Sure. Do exactly what you did after that.",
+        "speaker": "BLUE",
+        "delivery": "dry",
+        "card": [
+          "BUILDING CHAT",
+          "24 new messages"
+        ]
+      },
+      {
+        "text": "Close my window?",
+        "speaker": "GRAY",
+        "delivery": "confused"
+      },
+      {
+        "text": "Yeah. Listen to that applause.",
+        "speaker": "BLUE",
+        "delivery": "deadpan"
+      }
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Story Critic"
+  short_description: "Challenge logic before spending render time"
+  default_prompt: "Use $shorts-story-critic to challenge logic before spending render time and check the resulting files."

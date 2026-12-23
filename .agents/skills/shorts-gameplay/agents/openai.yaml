@@ -1,4 +1,4 @@
 interface:
-  display_name: "Gameplay Selection"
-  short_description: "Select rights-cleared, nonoverlapping parkour footage"
-  default_prompt: "Use $shorts-gameplay to locate and verify an unused continuous parkour interval."
+  display_name: "Shorts Gameplay"
+  short_description: "Choose a clean or moving background"
+  default_prompt: "Use $shorts-gameplay to choose a clean or moving background and check the resulting files."

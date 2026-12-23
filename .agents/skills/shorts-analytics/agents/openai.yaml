@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Analytics"
+  short_description: "Interpret user-supplied outcomes"
+  default_prompt: "Use $shorts-analytics to interpret user-supplied outcomes and check the resulting files."

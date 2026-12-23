@@ -1,3 +1,5 @@
+> Classic V3 workflow. For a V4 batch or a folder containing batch.json, follow [V4](V4.md) and [the production guide](../SHORTS_FACTORY_V4.md) instead.
+
 # Produce one batch
 
 Read SHORTS_FACTORY_V3.md completely and execute every production stage immediately. Use the available authorized tools, project resources, SCRIPT.txt, existing assets and production history. Use the local shorts-director skill to coordinate the stages from CONTRACT.md. Keep the iSpoof chat UI active for every slot.

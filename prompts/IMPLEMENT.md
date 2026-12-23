@@ -1,3 +1,5 @@
+> Classic V3 workflow. For a V4 batch or a folder containing batch.json, follow [V4](V4.md) and [the production guide](../SHORTS_FACTORY_V4.md) instead.
+
 # Implement and run the first batch
 
 Work inside the current karthikbingi9/text-shorts checkout. Act as the implementation engineer, editor and producer. Read AGENTS.md, SHORTS_FACTORY_V3.md, CONTRACT.md and .agents/skills/shorts-director/SKILL.md. Follow the ten project skills and the stage prompts they reference. Do the work in this session. Reuse working code. Leave unrelated files alone.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Plot Twist"
+  short_description: "Design an earned reversal"
+  default_prompt: "Use $shorts-plot-twist to design an earned reversal and check the resulting files."

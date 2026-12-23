@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Originality Guard"
+  short_description: "Screen candidates and rechecks after repair"
+  default_prompt: "Use $shorts-originality-guard to screen candidates and rechecks after repair and check the resulting files."

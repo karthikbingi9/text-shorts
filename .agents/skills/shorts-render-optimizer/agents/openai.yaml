@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Render Optimizer"
+  short_description: "Size a run for the host"
+  default_prompt: "Use $shorts-render-optimizer to size a run for the host and check the resulting files."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Retention Engine"
+  short_description: "Locate a weak segment before review"
+  default_prompt: "Use $shorts-retention-engine to locate a weak segment before review and check the resulting files."

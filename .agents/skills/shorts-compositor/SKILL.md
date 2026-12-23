@@ -1,9 +1,28 @@
 ---
 name: shorts-compositor
-description: "Compose and render a dark-mode iSpoof chat Short with animated bubbles, three pictures, continuous gameplay and synchronized sound."
+description: "Use to build and inspect the animated cut in the text-shorts project."
 ---
 
-# Chat Compositor
+# Compositor
+
+## V4
+
+Use [the shared contract](../../../CONTRACT.md) and [stage order](../../../prompts/V4.md). Apply this pass when asked to build and inspect the animated cut.
+
+1. Start with profile, CSS, timeline, art and mix.
+2. Keep the actual CSS adapter connected, compare left and right alignment, then inspect first frame, transitions and image hold. Watch for an old bubble stranded under the header.
+3. Deliver review.mp4 and cover.png. Hand off to `shorts-render-optimizer` when applicable.
+
+**Acceptance check**
+Check H.264 1080 × 1920 yuv420p, constant selected cadence and continuous readable arrivals.
+
+**Calibration**
+Keep “old messages retire as whole turns”. Reject “a static full conversation shown from frame zero”.
+
+**Recovery**
+If the check fails, reflow the failed turn or shorten the attachment and resume. Record the unresolved issue if it persists.
+
+## V3 route only
 
 Read prompts/09-composite.md and CONTRACT.md. Preserve the iSpoof chat UI in ui/ispoof/chat.css and shorts/visual.py, including the attribution in ui/ispoof/NOTICE.md. Keep the upstream message rules and the dark overrides separate. Run `python3 -m shorts demo` to check the local encoder after a setup change. Confirm source selection and asset paths before a production render.
 

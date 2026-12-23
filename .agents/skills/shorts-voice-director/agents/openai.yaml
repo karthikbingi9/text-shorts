@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Voice Director"
+  short_description: "Direct a performance or fix an unnatural line"
+  default_prompt: "Use $shorts-voice-director to direct a performance or fix an unnatural line and check the resulting files."

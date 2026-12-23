@@ -1,0 +1,11 @@
+{
+  "date":"2026-12-23",
+  "evidence_type":"Public Shorts grid metadata and selected thumbnail inspection",
+  "sources":[
+    {"handle":"YappingFlow","sample":48,"uppercase_titles":35,"questions":5,"upper_middle_views":147000,"example_ids":["mvJ682lM9W4","OD_4qK1L6r8","X9TnPmEcKdE"],"sample_layout":"light chat, colorful obstacle backgrounds"},
+    {"handle":"KiroText","sample":45,"uppercase_titles":1,"questions":0,"upper_middle_views":954000,"example_ids":["7d50A1R1Qkk","cN_DmOQ6PT4","Kf82r1HQO2M"],"sample_layout":"compact dark chat, variable height"},
+    {"handle":"aerotxt","sample":48,"uppercase_titles":0,"questions":0,"upper_middle_views":382000,"example_ids":["BtOA5jA__m0","y5hTzjGds48","WkSUyPDVjyQ"],"sample_layout":"dark chat, pictures, colored icons"}
+  ],
+  "unavailable":["reliable playback","message timestamps","acting","private retention","sound mix"],
+  "defaults":{"opening_frame":0,"max_hook_words":10,"target_characters_per_second":20,"final_hold_seconds":1.24}
+}

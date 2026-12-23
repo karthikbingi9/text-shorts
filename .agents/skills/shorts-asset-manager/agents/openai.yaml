@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Asset Manager"
+  short_description: "Establish provenance before media work"
+  default_prompt: "Use $shorts-asset-manager to establish provenance before media work and check the resulting files."

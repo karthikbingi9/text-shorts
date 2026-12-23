@@ -1,4 +1,4 @@
 interface:
-  display_name: "Voice Direction"
-  short_description: "Direct two speakers and prepare measured speech clips"
-  default_prompt: "Use $shorts-voices to prepare and check a separate voice file for each message."
+  display_name: "Shorts Voices"
+  short_description: "Synthesize or regenerate dialogue"
+  default_prompt: "Use $shorts-voices to synthesize or regenerate dialogue and check the resulting files."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Auto Repair"
+  short_description: "Recover an interrupted or rejected stage"
+  default_prompt: "Use $shorts-auto-repair to recover an interrupted or rejected stage and check the resulting files."

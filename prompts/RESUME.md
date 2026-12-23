@@ -1,3 +1,5 @@
+> Classic V3 workflow. For a V4 batch or a folder containing batch.json, follow [V4](V4.md) and [the production guide](../SHORTS_FACTORY_V4.md) instead.
+
 # Repair or resume a batch
 
 Locate the requested run in runs/ or the latest matching unfinished one. Read its report, the V3 checks, CONTRACT.md and the relevant project skills. Leave every verified release untouched. Identify the earliest changed input or missing artifact for each unfinished slot.

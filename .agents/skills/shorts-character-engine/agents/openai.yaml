@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Character Engine"
+  short_description: "Invent or distinguish two speakers"
+  default_prompt: "Use $shorts-character-engine to invent or distinguish two speakers and check the resulting files."

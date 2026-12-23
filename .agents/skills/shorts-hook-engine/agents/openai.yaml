@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shorts Hook Engine"
+  short_description: "Choose an opening before writing the middle"
+  default_prompt: "Use $shorts-hook-engine to choose an opening before writing the middle and check the resulting files."
